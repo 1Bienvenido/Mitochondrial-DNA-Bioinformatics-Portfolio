@@ -1,4 +1,3 @@
-# About this Portfolio
 # Mitochondrial DNA & Bioinformatics Portfolio
 
 ## About This Portfolio
