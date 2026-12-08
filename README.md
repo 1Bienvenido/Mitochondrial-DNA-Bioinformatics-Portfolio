@@ -94,7 +94,7 @@ Analysis to Predictive Modeling.
 
 ## Author
 
-Lassina Bienvenue Soma
+Lassina Bienvenue Zoma
 
 ## Data Ethics and Reproducibility
 
